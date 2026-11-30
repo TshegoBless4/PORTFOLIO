@@ -484,6 +484,205 @@ const caseStudies = {
       </div>
     `,
   },
+
+  project5: {
+    content: `
+      <div class="case-study">
+        <h2>Track My Fin – AI-assisted personal-finance web application</h2>
+        <div class="case-meta">UX/UI Designer & Developer | Apr 2026 - Nov 2026</div>
+
+        <h3>Problem Statement</h3>
+        <p>Many people have no simple way to see what a month of spending looked like, plan debt repayment, or check a budget against what actually happened. Most bank apps, like the one I use for instance, list transactions but do not categorize or explain them.</p>
+
+        <h3>Product Goals</h3>
+        <ol>
+          <li>Sign up, import a CSV or PDF bank statement (or add transactions manually, choosing the date they happened).</li>
+          <li>Review the automatic categories, set monthly category limits (budgets), and plan debt payoff and savings goals.</li>
+          <li>Read a monthly report about where your money went and how you could improve in the future.</li>
+          <li>Fin (AI) acts as a guide and answers questions about the person's own data, only if the person allows it.</li>
+        </ol>
+
+        <h3>User Personas</h3>
+
+        <h4>Persona 1 - Thabo, The First-Time Earner</h4>
+        <p><strong>Demographics:</strong> Thabo is a 23-year-old who works as a Junior Software Developer. He recently got his job after graduating from the University of Johannesburg. He lives in Johannesburg and earns an income of R18,000/month.</p>
+        <p><strong>Goals:</strong></p>
+        <ol>
+          <li>Understand where his money goes each month.</li>
+          <li>Pay off store card within 6 months.</li>
+          <li>Start building emergency savings.</li>
+        </ol>
+        <p><strong>Financial Situation:</strong> Thabo has recently started earning a salary and is navigating financial independence for the first time. He has a store card with a balance of R5,000 and a student loan with R45,000 remaining. He struggles to track his spending, often finding that his money "disappears" before the end of the month. He has tried using budgeting apps in the past but found them tedious and time-consuming to maintain.</p>
+
+        <h4>Persona 2 - Lerato, The Student Budgeter</h4>
+        <p><strong>Demographics:</strong> Lerato is a 20-year-old third-year university student studying at the University of Cape Town student accommodation. She lives in Cape Town and earns a monthly income of R3,500, which comes from a combination of a part-time job and an allowance from her family.</p>
+        <p><strong>Goals:</strong></p>
+        <ol>
+          <li>Save for a deposit on her first apartment after graduation.</li>
+          <li>Make her money last through the month.</li>
+          <li>Track expenses across cash and card.</li>
+        </ol>
+        <p><strong>Financial Situation:</strong> Lerato lives on a very tight budget and uses a mix of cash and mobile money for her daily expenses. She has no formal debt but occasionally overspends and finds herself borrowing from friends to get through the month. She has tried using spreadsheets to track her spending but finds them intimidating and difficult to maintain consistently.</p>
+
+        <h3>User Flow</h3>
+        <div class="media-container horizontal-media">
+          <img src="/images/TrackMyFinUserFlow.png" alt="Track My Fin User Flow Diagram">
+        </div>
+
+        <h3>Sitemap</h3>
+        <div class="media-container horizontal-media">
+          <img src="/images/TrackMyFinSitemap.png" alt="Track My Fin Sitemap">
+        </div>
+
+        <h3>Wireframes (Mid-Fidelity)</h3>
+
+        <div class="wireframe-section">
+
+          <!-- Account -->
+          <div class="wireframe-subsection">
+            <h4>Account: Sign In / Sign Up</h4>
+            <div class="wireframe-image">
+              <div class="media-container horizontal-media">
+                <img src="/images/Account_signin_signup.png" alt="Account Sign In / Sign Up Wireframe">
+              </div>
+            </div>
+          </div>
+
+          <!-- Overview / Dashboard -->
+          <div class="wireframe-subsection">
+            <h4>Overview / Dashboard</h4>
+            <div class="wireframe-description">
+              <p><strong>Purpose:</strong> The dashboard. It shows where the money stands and is where transactions come in.</p>
+              <p><strong>Layout, top to bottom:</strong></p>
+              <ul>
+                <li>Heading "Good morning." with a short summary line, and a time filter (All time / Month) on the right.</li>
+                <li>Three stat cards in a row: Income, Spending and Available.</li>
+                <li>Two cards side by side. The left card, "Where your money went", holds a doughnut chart by category. The right card, "Import a bank statement", holds a drop area for a CSV or PDF, a Choose file button, and a manual entry form (description, amount, date, Add transaction).</li>
+                <li>A full-width Review queue card. Imported transactions wait here, each row with a category dropdown and an Approve button, or a Save rule button when the category was changed.</li>
+              </ul>
+            </div>
+            <div class="wireframe-image">
+              <div class="media-container horizontal-media">
+                <img src="/images/Wireframe_Overview.png" alt="Overview / Dashboard Wireframe">
+              </div>
+            </div>
+          </div>
+
+          <!-- Budget -->
+          <div class="wireframe-subsection">
+            <h4>Budget</h4>
+            <div class="wireframe-description">
+              <p><strong>Purpose:</strong> Set monthly limits per category and track savings goals.</p>
+              <p><strong>Layout:</strong></p>
+              <ul>
+                <li>Three stat cards: Monthly budget, Used so far and Still available.</li>
+                <li>A narrow "Add category" card on the left (category name, monthly limit, colour, Add category button). A wider "Your monthly plan" card on the right shows one progress bar per category. A bar turns red when the limit is passed.</li>
+                <li>"What you're saving for": savings goal cards with progress, plus an Add goal button.</li>
+                <li>"Budget for what's coming": a card of guidance text.</li>
+              </ul>
+            </div>
+            <div class="wireframe-image">
+              <div class="media-container horizontal-media">
+                <img src="/images/Wireframe_Budget.png" alt="Budget Wireframe">
+              </div>
+            </div>
+          </div>
+
+          <!-- Debt -->
+          <div class="wireframe-subsection">
+            <h4>Debt</h4>
+            <div class="wireframe-description">
+              <p><strong>Purpose:</strong> Record debts, plan payoff and log payments.</p>
+              <p><strong>Layout:</strong></p>
+              <ul>
+                <li>Three stat cards: Total remaining, Highest rate and Estimated payoff.</li>
+                <li>"Add a debt" form on the left (name, balance, interest rate, next payment due date). "Debt overview" on the right lists each debt with a Record payment action. It shows "Add a debt to get started" when empty.</li>
+                <li>"What if I paid extra each month?": extra amount and target date inputs, and a Use avalanche strategy button. Next to it is the Fin payoff plan card, with an Ask Fin to build my payoff plan button. This asks permission first through Privacy & Fin.</li>
+                <li>"What you have paid off": a history list of payments with a Clear history button.</li>
+              </ul>
+            </div>
+            <div class="wireframe-image">
+              <div class="media-container horizontal-media">
+                <img src="/images/Wireframe_Debt.png" alt="Debt Wireframe">
+              </div>
+            </div>
+          </div>
+
+          <!-- Reports -->
+          <div class="wireframe-subsection">
+            <h4>Reports</h4>
+            <div class="wireframe-description">
+              <p><strong>Purpose:</strong> A monthly summary of income, spending and progress.</p>
+              <p><strong>Layout:</strong></p>
+              <ul>
+                <li>Heading "Your money, in focus." with three buttons: Generate report, Export CSV and Download summary.</li>
+                <li>A full-width AI summary card holding Fin's monthly paragraph and tips.</li>
+                <li>"Income vs spending": a large chart by month on the left. "Worth celebrating": wins and milestones on the right.</li>
+              </ul>
+            </div>
+            <div class="wireframe-image">
+              <div class="media-container horizontal-media">
+                <img src="/images/Wireframe_Reports.png" alt="Reports Wireframe">
+              </div>
+            </div>
+          </div>
+
+          <!-- Notifications -->
+          <div class="wireframe-subsection">
+            <h4>Notifications</h4>
+            <div class="wireframe-description">
+              <p><strong>Purpose:</strong> Alerts and reminders the user controls.</p>
+              <p><strong>Layout:</strong></p>
+              <ul>
+                <li>Filter tabs: All, Unread, Upcoming, Fin insights.</li>
+                <li>One list card. Each row has an icon, a short title and message, and a Read action.</li>
+              </ul>
+            </div>
+            <div class="wireframe-image">
+              <div class="media-container horizontal-media">
+                <img src="/images/Wireframe_Notifications.png" alt="Notifications Wireframe">
+              </div>
+            </div>
+          </div>
+
+          <!-- Settings -->
+          <div class="wireframe-subsection">
+            <h4>Settings</h4>
+            <div class="wireframe-description">
+              <p><strong>Purpose:</strong> Profile, security, categories, data and appearance in one place.</p>
+              <p><strong>Layout:</strong></p>
+              <ul>
+                <li>A section menu on the left: Profile, Account security, Categories, Notifications, Data management, Appearance. Each item jumps to its card.</li>
+                <li>A column of cards on the right:
+                  <ul>
+                    <li>Your profile: name, email, monthly income, occupation, goal, Save changes.</li>
+                    <li>Your sign-in: current and new password, Update password.</li>
+                    <li>Make categories your own: add a category, custom category rules with keyword and category, Add rule, Apply to history.</li>
+                    <li>Notifications: alert toggles.</li>
+                    <li>Your data stays in this browser: Export JSON, Clear all data, link to Privacy & Fin.</li>
+                    <li>Look, motion and companion: theme choice (Ocean, Violet, Dawn or Matter), and Replay the getting-started guide.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="wireframe-image">
+              <div class="media-container horizontal-media">
+                <img src="/images/Wireframe_Settings.png" alt="Settings Wireframe">
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- Close wireframe-section -->
+
+        <h3>Prototype</h3>
+        <p><a href="https://www.figma.com/proto/Z4NIvYwmKdyio9KqJbBGVL/trackmyfindesigns?node-id=1-3&p=f&viewport=228%2C-376%2C0.39&t=x1HgzYoWsZqeWLLK-8&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3&show-proto-sidebar=1&page-id=0%3A1&hide-ui=1" target="_blank" rel="noopener noreferrer" class="external-link">View Track My Fin Prototype &rarr;</a></p>
+
+        <h3>Final Web Application</h3>
+        <p><a href="https://track-my-fin-finance-web-app.vercel.app/index.html" target="_blank" rel="noopener noreferrer" class="external-link">View Web Application &rarr;</a></p>
+
+      </div>
+    `,
+  },
 };
 
 // ============================================

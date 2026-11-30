@@ -1,4 +1,3 @@
-
 :root {
     --bg-primary: #0f1117;
     --bg-secondary: #161922;
@@ -927,6 +926,30 @@ h1 {
     margin-bottom: 0;
 }
 
+/* Bullet lists inside wireframe descriptions */
+.wireframe-description ul {
+    margin: 0.25rem 0 0 1.25rem;
+}
+
+.wireframe-description ul:last-child,
+.wireframe-description li:last-child {
+    margin-bottom: 0;
+}
+
+.wireframe-description li {
+    margin-bottom: 0.5rem;
+    font-size: 0.96rem;
+    line-height: 1.6;
+}
+
+.wireframe-description li::marker {
+    color: var(--accent);
+}
+
+.wireframe-description ul ul {
+    margin: 0.5rem 0 0 1.25rem;
+}
+
 /* Image grid layouts inside wireframe sections */
 .wireframe-image {
     display: flex;
@@ -965,6 +988,82 @@ h1 {
     background: var(--accent);
     color: #ffffff;
     border-color: var(--accent);
+}
+
+/* ============================================
+   IMAGE LIGHTBOX (click an image to view it full size)
+   ============================================ */
+.case-study .media-container img {
+    cursor: zoom-in;
+}
+
+.case-study .media-container img:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.lightbox-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 24px 24px;
+    background: rgba(15, 17, 23, 0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    cursor: zoom-out;
+}
+
+.lightbox-overlay.is-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
+    background: #ffffff;
+    cursor: default;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.lightbox-close:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.lightbox-close:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+body.lightbox-locked {
+    overflow: hidden;
 }
 
 /* Footer */
